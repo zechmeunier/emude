@@ -180,6 +180,7 @@ series_plot(observations = both_pops, x = t, y = N_t, group = series,
             predictions = multi_diff_preds)
 ```
 
+### Test for name_TBD()
 
 # Continuous-time model constructors
 
@@ -297,3 +298,5 @@ multi_deriv_preds <-
 series_plot(observations = both_pops, x = t, y = N_t, group = series,
             predictions = multi_deriv_preds)
 ```
+
+### Test for ODE_model()
