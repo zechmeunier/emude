@@ -1136,7 +1136,7 @@ ODE_model <- function(
   JuliaCall::julia_eval(paste0("p_julia_",uid," = NamedTuple(p_julia_",uid,")"), need_return = "Julia")
   JuliaCall::julia_assign(paste0("data_julia_",uid),convert_column_types(data))
 
-  julia_model <- julia_eval(paste0("deriv_",uid,", parameters_",uid," = build_custom_ode(f_julia,p_julia_",uid,")"))
+  julia_model <- JuliaCall::julia_eval(paste0("deriv_",uid,", parameters_",uid," = build_custom_ode(f_julia,p_julia_",uid,")"))
 
   if(is.null(covariates)){
     JuliaCall::julia_eval(paste0("julia_model_",uid,"=",model_type,

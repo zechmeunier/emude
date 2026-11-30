@@ -25,8 +25,8 @@
 #' - `derivative matching` for a non-state-space training process with two steps. First, a
 #' smoothing function is fit to the data using a spline regression. Then, the UDE
 #' model is trained by comparing the derivatives of the smoothing functions to
-#' the derivatives predicted by the right-hand side of the UDE. It is the default
-#' because it is the fastest method, but it is **not** always the most accurate.
+#' the derivatives predicted by the right-hand side of the UDE. It is the
+#' fastest method, but it is **not** always the most accurate.
 #' - `shooting` for a non-state-space training process that simulates a solution
 #' to the ODE model over the full length of the training set with smooth changes
 #' over time. It has difficulty escaping local minimum solutions of datasets
@@ -89,7 +89,7 @@
 #' @export
 train_UDE <- function(
     model,
-    loss_function = "derivative matching",
+    loss_function = "joint likelihood",
     optimizer = "Adam",
     regularization_weight = 0.0,
     loss_options = list(),
