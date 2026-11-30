@@ -20,8 +20,8 @@ emude_setup()
 
 Create 3 datasets:
 
-- one time series simulated from a logistic growth model with carrying capacity $K$
-- one time series simulated from a Ricker model with carrying capacity $2K$
+- one time series simulated from a Ricker model with carrying capacity $K$
+- one time series simulated from a logistic growth model with carrying capacity $2K$
 - multiple time series simulated from both models
 
 ```{r}
@@ -64,7 +64,7 @@ ggplot() +
 
 # Discrete-time model constructors
 
-## Non-parameteric models
+## Non-parametric models
 
 ### Test for NNDE()
 
